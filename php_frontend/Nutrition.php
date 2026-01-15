@@ -9,7 +9,8 @@
   <link rel="stylesheet" href="Stylesheets/homestyles.css" />
 </head>
 <body>
-<script src = "Hamburger.js"></script>
+	<script src = "Scripts/Hamburger.js"></script>
+	<script src="Scripts/theme.js"></script>
 </body>
 </html>
 

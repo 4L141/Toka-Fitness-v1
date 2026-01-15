@@ -8,6 +8,7 @@ namespace ConsoleBackend
     {
         static void Main(string[] args)
         {
+            // Test database connection BEFORE anything else
             try
             {
                 using (var conn = Database.GetConnection())
@@ -18,9 +19,10 @@ namespace ConsoleBackend
             catch (Exception ex)
             {
                 Console.WriteLine("Connection failed: " + ex.Message);
+                return; // Important fix
             }
 
-            // Usage: console_backend.exe request.json response.json
+            // Usage check
             if (args.Length < 2)
             {
                 Console.WriteLine("Usage: console_backend.exe <input.json> <output.json>");
@@ -38,7 +40,6 @@ namespace ConsoleBackend
 
             try
             {
-                // Read and parse input JSON
                 string jsonRequest = File.ReadAllText(inputPath);
                 Request request = JsonConvert.DeserializeObject<Request>(jsonRequest);
 
@@ -54,21 +55,32 @@ namespace ConsoleBackend
                         response = UserService.Login(request);
                         break;
 
+                    case "get_users":
+                        response = UserService.GetUsers();
+                        break;
+
+                    case "update_user":
+                        response = UserService.UpdateUser(request);
+                        break;
+
+                    case "delete_user":
+                        response = UserService.DeleteUser(request);
+                        break;
+
                     default:
                         response = new Response { Status = "error", Message = "Unknown action" };
                         break;
                 }
 
-                // Convert to formatted JSON and write to file
-                string jsonResponse = JsonConvert.SerializeObject(response, Newtonsoft.Json.Formatting.Indented);
+                string jsonResponse = JsonConvert.SerializeObject(response, Formatting.Indented);
                 File.WriteAllText(outputPath, jsonResponse);
 
-                Console.WriteLine($"Processed {request.Action} successfully ");
+                Console.WriteLine($"Processed {request.Action} successfully");
             }
             catch (Exception ex)
             {
                 var errorResponse = new Response { Status = "error", Message = ex.Message };
-                File.WriteAllText(outputPath, JsonConvert.SerializeObject(errorResponse, Newtonsoft.Json.Formatting.Indented));
+                File.WriteAllText(outputPath, JsonConvert.SerializeObject(errorResponse, Formatting.Indented));
                 Console.WriteLine("An error occurred: " + ex.Message);
             }
         }

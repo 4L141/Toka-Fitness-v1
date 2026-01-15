@@ -121,7 +121,7 @@
   <?php include 'footer.php'; ?>
 
   <!-- scripts loaded at end so theme.js can bind correctly -->
-  <script src="theme.js"></script>
-  <script src="Hamburger.js"></script>
+	<script src = "Scripts/Hamburger.js"></script>
+	<script src="Scripts/theme.js"></script>
 </body>
 </html>

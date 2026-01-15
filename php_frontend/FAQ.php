@@ -148,8 +148,9 @@
 </section>
 
 
-<script src="Hamburger.js"></script>
-<script src="faq.js"></script>
+	<script src = "Scripts/Hamburger.js"></script>
+	<script src="Scripts/theme.js"></script>
+	<script src="Scripts/faq.js"></script>
 
 </body>
 </html>

@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Toka Fitness</title>
   <link rel="stylesheet" href="Stylesheets/homestyles.css" />
-  <link rel="stylesheet" href="contact.css" />
+  <link rel="stylesheet" href="Stylesheets/contact.css" />
 </head>
 <body>
 
@@ -103,8 +103,8 @@
     <a class="btn" href="FAQ.php">More FAQs</a>
   </div>
 </section>
-
-<script src = "Hamburger.js"></script>
+	<script src = "Scripts/Hamburger.js"></script>
+	<script src="Scripts/theme.js"></script>
 </body>
 </html>
 

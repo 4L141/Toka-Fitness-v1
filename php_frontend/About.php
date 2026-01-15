@@ -7,9 +7,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About/Toka Fitness</title>
   <link rel="stylesheet" href="Stylesheets/homestyles.css" />
-  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="Stylesheets/about.css" />
 </head>
 <body>
+
+  <!-- THEME BUTTON -->
+  <button id="themeToggle" class="theme-toggle">🌙</button>
 
   <section class="about-hero">
     <div class="hero-overlay"></div>
@@ -71,7 +74,7 @@
 
       <div class="trainers-grid">
         <article class="trainer-card">
-          <img src="Marcus.jpg" alt="Marcus Thompson" />
+          <img src="Images/Marcus.jpg" alt="Marcus Thompson" />
           <div class="trainer-body">
             <h4>Marcus Thompson</h4>
             <p class="text-muted">Strength & Conditioning Coach</p>
@@ -80,7 +83,7 @@
         </article>
 
         <article class="trainer-card">
-          <img src="Jessica.jpg" alt="Jessica Martinez" />
+          <img src="Images/Jessica.jpg" alt="Jessica Martinez" />
           <div class="trainer-body">
             <h4>Jessica Martinez</h4>
             <p class="text-muted">Nutrition & Wellness</p>
@@ -89,7 +92,7 @@
         </article>
 
         <article class="trainer-card">
-          <img src="Kim.jpg" alt="David Kim" />
+          <img src="Images/Kim.jpg" alt="David Kim" />
           <div class="trainer-body">
             <h4>Kim David</h4>
             <p class="text-muted">Functional Training</p>
@@ -139,9 +142,8 @@
     </section>
 
   </main>
-
-
-<script src = "Hamburger.js"></script>
+	<script src = "Scripts/Hamburger.js"></script>
+	<script src="Scripts/theme.js"></script>
 </body>
 </html>
 

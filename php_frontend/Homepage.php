@@ -15,7 +15,7 @@
 
 <section class="hero" style="
     height: 500px;
-    background-image: url('Image1.jpg');
+    background-image: url('Images/Image1.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -55,12 +55,12 @@
 <h2 class="section-title">World-Class Facilities</h2>
 <div class="facilities">
   <div class="facility-box">
-    <img src="cardio.jpg" alt="Cardio Zone">
+    <img src="Images/cardio.jpg" alt="Cardio Zone">
     <h3>Premium Cardio Zone</h3>
     <p>Top-tier cardio equipment for maximum endurance improvement.</p>
   </div>
   <div class="facility-box">
-    <img src="strength.jpg" alt="Strength Area">
+    <img src="Images/strength.jpg" alt="Strength Area">
     <h3>Strength Training Area</h3>
     <p>High-quality machines and free weights for serious strength building.</p>
   </div>
@@ -82,9 +82,9 @@
   </div>
 </div>
 
-<script src="theme.js"></script>
-<script src="Motivation.js"></script>
-<script src="Hamburger.js"></script>
+	<script src = "Scripts/Hamburger.js"></script>
+	<script src="Scripts/theme.js"></script>
+	<script src="Scripts/Motivation.js"></script>
 
 <?php include 'footer.php'; ?>
 </body>

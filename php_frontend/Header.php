@@ -14,11 +14,7 @@
       <a href="#!" class="dropdown-btn">Services ▾</a>
       <ul class="dropdown-content">
         <li><a href="Pricing.php">Pricing</a></li>		
-        <li><a href="ToolsAndresources.php">Tools & Resources</a></li>
-        <li><a href="FitnessServices.php">Fitness Services</a></li>
         <li><a href="Store.php">Store</a></li>
-        <li><a href="ContentHub.php">Content Hub</a></li>
-        <li><a href="Nutrition.php">Nutrition & Wellness</a></li>
       </ul>
     </div>
     
@@ -27,5 +23,5 @@
     <a href="FAQ.php">FAQ</a>
   </nav>
 
-  <a class="btn" href="Pricing.php">Join</a>
+  <a class="btn" href="SignUp.php">LogIn/SignUp</a>
 </header>

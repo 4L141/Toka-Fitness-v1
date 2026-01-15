@@ -9,7 +9,9 @@
   <link rel="stylesheet" href="Stylesheets/homestyles.css" />
 </head>
 <body>
-<script src = "Hamburger.js"></script>
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+<script src = "Scripts/Hamburger.js"></script>
+<script src="Scripts/theme.js"></script>
 </body>
 </html>
 
